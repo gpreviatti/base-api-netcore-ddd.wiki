@@ -10,9 +10,13 @@
 ## Infrastructure.Data
 
 "Microsoft.EntityFrameworkCore.Design" Version="5.0.4" 
+
 "Microsoft.EntityFrameworkCore.SqlServer" Version="5.0.4" 
-"Microsoft.EntityFrameworkCore.Tools" Version="5.0.4">
+
+"Microsoft.EntityFrameworkCore.Tools" Version="5.0.4"
+
 "Microsoft.EntityFrameworkCore.SqlServer.Design" Version="1.1.6" 
+
 "Pomelo.EntityFrameworkCore.MySql" Version="5.0.0-alpha.2" 
 
 ## Infrastructure.CrossCutting
