@@ -25,8 +25,8 @@
 
 ## Infrastructure.Helpers
 
+"BCrypt.Net-Next" Version="4.0.2" 
+
 ## Project
 
 ### Service
-
-"BCrypt.Net-Next" Version="4.0.2" 
